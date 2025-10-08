@@ -1,0 +1,4 @@
+Câu lệnh để cài đặt email và name là:
+
+git config --global user.name "Udemy - Tuan Nguyen"
+git config --global user.email "tuanrolex1993@gmail.com"
